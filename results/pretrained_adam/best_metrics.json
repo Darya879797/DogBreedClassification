@@ -1,0 +1,6 @@
+{
+  "best_epoch": 5,
+  "best_val_accuracy": 0.4620822622107969,
+  "val_loss_at_best_accuracy": 2.4155661385128444,
+  "selection_metric": "val_accuracy"
+}

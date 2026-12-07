@@ -1,0 +1,68 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+.venv-tf/
+venv/
+env/
+
+# Dataset images
+data/*.jpg
+data/*.jpeg
+data/*.png
+data/*.bmp
+data/*.webp
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.bmp
+data/**/*.webp
+data/**/*.JPG
+data/**/*.JPEG
+data/**/*.PNG
+
+# Pretrained weights
+data/pretrained/
+
+# Model checkpoints
+checkpoints/
+checkpoints_pre_bn_tuning/
+*_checkpoints/
+
+# Large model files and archives
+*.ckpt*
+*.tar
+*.zip
+*.7z
+*.pth
+*.pt
+*.onnx
+*.h5
+*.keras
+
+# Backup experiment folders
+results_pre_bn_tuning/
+results_bn099_*/
+checkpoints_bn099_*/
+checkpoints_pre_bn_tuning/
+
+# Diagnostic image grids
+results/diagnostics/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs
+*.log
+*.tmp
+
+# Raw Stanford Dogs dataset
+data/raw/
+
+# Old experimental implementation
+archive/

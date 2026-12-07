@@ -1,0 +1,2 @@
+﻿epoch,train_loss,train_accuracy,val_loss,val_accuracy,train_steps,val_steps,seconds
+1,4.4613923659029355,0.05040266592613163,6.497344444067742,0.01703084832904884,3601,778,1193.2

@@ -1,0 +1,11 @@
+{
+  "experiment": "scratch_adam",
+  "epochs": 1,
+  "batch_size": 4,
+  "learning_rate": null,
+  "max_train_steps": 300,
+  "max_val_steps": 10,
+  "batch_norm_decay": 0.99,
+  "seed": 42,
+  "learning_rate_used": 0.0001
+}
