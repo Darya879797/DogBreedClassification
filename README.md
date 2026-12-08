@@ -60,3 +60,26 @@ Stanford Dogs Dataset:
 
 Контрольные точки моделей и предобученные веса
 в репозиторий не включены.
+
+
+## Оценка обученных моделей
+
+Для итоговой оценки используется скрипт `src/evaluate_custom.py`.
+
+Скрипт загружает лучшую сохранённую модель (`best_model`) и выполняет классификацию изображений тестовой выборки Stanford Dogs Dataset.
+
+Поддерживаются три эксперимента:
+
+```powershell
+python .\src\evaluate_custom.py --experiment pretrained_adam
+python .\src\evaluate_custom.py --experiment pretrained_adasmooth
+python .\src\evaluate_custom.py --experiment scratch_adam
+```
+
+Результаты сохраняются в `results/evaluation/` и включают:
+- Accuracy, Precision, Recall и F1;
+- матрицу ошибок;
+- примеры правильной и ошибочной классификации;
+- таблицу предсказаний и метрики по классам.
+
+Для запуска необходимы локальные данные датасета и контрольные точки обученных моделей.
