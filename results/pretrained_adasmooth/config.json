@@ -1,11 +1,19 @@
 {
   "experiment": "pretrained_adasmooth",
-  "epochs": 5,
+  "epochs": 10,
   "batch_size": 4,
   "learning_rate": null,
+  "batch_norm_decay": 0.99,
   "max_train_steps": null,
   "max_val_steps": null,
-  "batch_norm_decay": 0.99,
+  "patience": null,
+  "min_epochs": null,
+  "min_delta": 0.0001,
+  "resume": true,
+  "overwrite": false,
   "seed": 42,
-  "learning_rate_used": 1e-05
+  "learning_rate_used": 1e-05,
+  "early_stopping_patience_used": 10,
+  "early_stopping_min_epochs_used": 10,
+  "resume_from_epoch": 5
 }

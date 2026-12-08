@@ -1,0 +1,121 @@
+﻿breed,precision,recall,f1,support
+Chihuahua,0.0,0.0,0.0,23
+Japanese Spaniel,0.0,0.0,0.0,28
+Maltese Dog,0.0,0.0,0.0,38
+Pekinese,0.0,0.0,0.0,22
+Shih Tzu,0.0,0.0,0.0,32
+Blenheim Spaniel,0.0,0.0,0.0,28
+Papillon,0.0,0.0,0.0,29
+Toy Terrier,0.0,0.0,0.0,26
+Rhodesian Ridgeback,0.0,0.0,0.0,26
+Afghan Hound,0.0,0.0,0.0,36
+Basset,0.0,0.0,0.0,26
+Beagle,0.0,0.0,0.0,29
+Bloodhound,0.0,0.0,0.0,28
+Bluetick,0.0,0.0,0.0,25
+Black And Tan Coonhound,0.0,0.0,0.0,24
+Walker Hound,0.0,0.0,0.0,23
+English Foxhound,0.0,0.0,0.0,23
+Redbone,0.0,0.0,0.0,22
+Borzoi,0.0,0.0,0.0,22
+Irish Wolfhound,0.0,0.0,0.0,33
+Italian Greyhound,0.0,0.0,0.0,27
+Whippet,0.0,0.0,0.0,28
+Ibizan Hound,0.0,0.0,0.0,28
+Norwegian Elkhound,0.0,0.0,0.0,29
+Otterhound,0.0,0.0,0.0,22
+Saluki,0.0,0.0,0.0,30
+Scottish Deerhound,0.0,0.0,0.0,35
+Weimaraner,0.0,0.0,0.0,24
+Staffordshire Bullterrier,0.0,0.0,0.0,23
+American Staffordshire Terrier,0.0,0.0,0.0,24
+Bedlington Terrier,0.0,0.0,0.0,27
+Border Terrier,0.0,0.0,0.0,26
+Kerry Blue Terrier,0.0,0.0,0.0,27
+Irish Terrier,0.0,0.0,0.0,25
+Norfolk Terrier,0.0,0.0,0.0,26
+Norwich Terrier,0.0,0.0,0.0,28
+Yorkshire Terrier,0.0,0.0,0.0,24
+Wire Haired Fox Terrier,0.0,0.0,0.0,23
+Lakeland Terrier,0.0,0.0,0.0,29
+Sealyham Terrier,0.0,0.0,0.0,30
+Airedale,0.0,0.0,0.0,30
+Cairn,0.0,0.0,0.0,29
+Australian Terrier,0.0,0.0,0.0,29
+Dandie Dinmont,0.0,0.0,0.0,27
+Boston Bull,0.0,0.0,0.0,27
+Miniature Schnauzer,0.0,0.0,0.0,23
+Giant Schnauzer,0.0,0.0,0.0,23
+Standard Schnauzer,0.0,0.0,0.0,23
+Scotch Terrier,0.0,0.0,0.0,24
+Tibetan Terrier,0.0,0.0,0.0,31
+Silky Terrier,0.0,0.0,0.0,27
+Soft Coated Wheaten Terrier,0.0,0.0,0.0,23
+West Highland White Terrier,0.0,0.0,0.0,25
+Lhasa,0.0,0.0,0.0,28
+Flat Coated Retriever,0.0,0.0,0.0,23
+Curly Coated Retriever,0.0,0.0,0.0,22
+Golden Retriever,0.0,0.0,0.0,22
+Labrador Retriever,0.0,0.0,0.0,25
+Chesapeake Bay Retriever,0.0,0.0,0.0,25
+German Short Haired Pointer,0.0,0.0,0.0,23
+Vizsla,0.0,0.0,0.0,23
+English Setter,0.0,0.0,0.0,24
+Irish Setter,0.0,0.0,0.0,23
+Gordon Setter,0.0,0.0,0.0,23
+Brittany Spaniel,0.0,0.0,0.0,23
+Clumber,0.0,0.0,0.0,22
+English Springer,0.157895,0.375,0.222222,24
+Welsh Springer Spaniel,0.666667,0.090909,0.16,22
+Cocker Spaniel,0.0,0.0,0.0,24
+Sussex Spaniel,0.0,0.0,0.0,22
+Irish Water Spaniel,0.193548,0.272727,0.226415,22
+Kuvasz,0.0,0.0,0.0,22
+Schipperke,0.0,0.0,0.0,23
+Groenendael,0.0,0.0,0.0,22
+Malinois,0.0,0.0,0.0,22
+Briard,0.25,0.130435,0.171429,23
+Kelpie,0.0,0.0,0.0,23
+Komondor,0.170213,0.347826,0.228571,23
+Old English Sheepdog,0.166667,0.04,0.064516,25
+Shetland Sheepdog,0.0,0.0,0.0,23
+Collie,0.0,0.0,0.0,23
+Border Collie,0.142857,0.318182,0.197183,22
+Bouvier Des Flandres,0.088608,0.318182,0.138614,22
+Rottweiler,0.2,0.130435,0.157895,23
+German Shepherd,0.0,0.0,0.0,23
+Doberman,0.0,0.0,0.0,22
+Miniature Pinscher,0.15,0.111111,0.12766,27
+Greater Swiss Mountain Dog,0.227273,0.2,0.212766,25
+Bernese Mountain Dog,0.318182,0.424242,0.363636,33
+Appenzeller,0.0,0.0,0.0,22
+Entlebucher,0.25,0.066667,0.105263,30
+Boxer,0.0,0.0,0.0,22
+Bull Mastiff,0.0,0.0,0.0,23
+Tibetan Mastiff,0.0,0.0,0.0,23
+French Bulldog,0.0,0.0,0.0,24
+Great Dane,0.0,0.0,0.0,23
+Saint Bernard,0.196429,0.44,0.271605,25
+Eskimo Dog,0.0,0.0,0.0,22
+Malamute,0.2,0.074074,0.108108,27
+Siberian Husky,0.111111,0.068966,0.085106,29
+Affenpinscher,0.053691,0.363636,0.093567,22
+Basenji,0.160714,0.290323,0.206897,31
+Pug,0.053097,0.2,0.083916,30
+Leonberg,0.2,0.193548,0.196721,31
+Newfoundland,0.081633,0.137931,0.102564,29
+Great Pyrenees,0.054348,0.3125,0.092593,32
+Samoyed,0.162602,0.606061,0.25641,33
+Pomeranian,0.166667,0.181818,0.173913,33
+Chow,0.054348,0.172414,0.082645,29
+Keeshond,0.10596,0.666667,0.182857,24
+Brabancon Griffon,0.054545,0.130435,0.076923,23
+Pembroke,0.179487,0.259259,0.212121,27
+Cardigan,0.022814,0.26087,0.041958,23
+Toy Poodle,0.021739,0.181818,0.038835,22
+Miniature Poodle,0.011429,0.086957,0.020202,23
+Standard Poodle,0.012658,0.041667,0.019417,24
+Mexican Hairless,0.072626,0.565217,0.128713,23
+Dingo,0.06,0.26087,0.097561,23
+Dhole,0.060606,0.545455,0.109091,22
+African Hunting Dog,0.054237,0.64,0.1,25

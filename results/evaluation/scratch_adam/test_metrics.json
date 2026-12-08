@@ -1,0 +1,13 @@
+{
+  "samples": 3064,
+  "correct": 245,
+  "incorrect": 2819,
+  "accuracy": 0.07996083550913838,
+  "precision_macro": 0.04277207714061645,
+  "recall_macro": 0.07921832948587616,
+  "f1_macro": 0.042982451034784055,
+  "experiment": "scratch_adam",
+  "checkpoint": "checkpoints\\scratch_adam\\best_model",
+  "selection_note": "best_model выбран по validation accuracy",
+  "class_count": 120
+}

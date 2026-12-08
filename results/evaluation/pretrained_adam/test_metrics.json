@@ -1,0 +1,13 @@
+{
+  "samples": 3064,
+  "correct": 1596,
+  "incorrect": 1468,
+  "accuracy": 0.52088772845953,
+  "precision_macro": 0.6172986613584928,
+  "recall_macro": 0.521074923670934,
+  "f1_macro": 0.4930899137423213,
+  "experiment": "pretrained_adam",
+  "checkpoint": "checkpoints\\pretrained_adam\\best_model",
+  "selection_note": "best_model выбран по validation accuracy",
+  "class_count": 120
+}

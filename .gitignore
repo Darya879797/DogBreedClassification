@@ -66,3 +66,7 @@ data/raw/
 
 # Old experimental implementation
 archive/
+
+/src/train.py
+/src/nets/
+/src/check_inception_restore.py

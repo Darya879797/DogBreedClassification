@@ -1,0 +1,13 @@
+{
+  "samples": 3064,
+  "correct": 1622,
+  "incorrect": 1442,
+  "accuracy": 0.529373368146214,
+  "precision_macro": 0.6179154933320338,
+  "recall_macro": 0.5271703241767982,
+  "f1_macro": 0.47937819096141976,
+  "experiment": "pretrained_adasmooth",
+  "checkpoint": "checkpoints\\pretrained_adasmooth\\best_model",
+  "selection_note": "best_model выбран по validation accuracy",
+  "class_count": 120
+}
